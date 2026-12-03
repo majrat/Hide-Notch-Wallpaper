@@ -56,3 +56,12 @@ You can inspect all 3 actions directly inside the Shortcuts app before running i
    - Renders the processed PNG to `~/Pictures/Notchless Wallpapers/`.
    - Applies the wallpaper to your notched display(s) via `NSWorkspace`.
 3. **Show Notification** — Displays `"Notchless Wallpaper Applied"` with the output resolution and filename.
+
+---
+
+## Support
+
+If you find this shortcut useful, you can support my work on Ko-fi:
+
+[![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20majrat-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/majrat)
+
