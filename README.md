@@ -2,6 +2,11 @@
 
 A zero-dependency macOS Apple Shortcut for notched MacBooks that fits any wallpaper cleanly below the menu bar notch with a pure-black top bar and macOS-style continuous squircle corners—plus optional Catppuccin Latte color grades.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/comparison-dark.png">
+  <img alt="Hide Notch Wallpaper — MacBook Display Comparison" src="assets/comparison-latte.png">
+</picture>
+
 ---
 
 ## Install (Latest: `v0.2`)
